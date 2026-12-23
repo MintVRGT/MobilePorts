@@ -3,6 +3,7 @@
   "price": "Free!",
   "featuredApp": true,
   "appNameStore": "Gorilla Tag",
-  "desc": "Gorilla Tag mobile port by ThaRatioPointVR\n\nNote: This uses gorillatagweb by boolonx." 
-  "packageName": "com.RatioPoint.GorillaTagMobile"
+  "desc": "Gorilla Tag mobile port by ThaRatioPointVR\n\nNote: This uses gorillatagweb by boolonx.",
+  "packageName": "com.RatioPoint.GorillaTagMobile",
+  "versionCode": 1
 }
